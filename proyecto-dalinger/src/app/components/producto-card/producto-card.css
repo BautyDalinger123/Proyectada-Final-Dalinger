@@ -1,0 +1,76 @@
+/* Contenedor de las cartas */
+#cartas {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    padding: 30px;
+    background: #000000;
+}
+
+/* Tarjetas */
+.card {
+    width: 18rem;
+    border: 3px solid #8C0318;
+    border-radius: 15px ;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background: white;
+}
+
+/* Efecto al pasar el mouse */
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+
+/* Imagen */
+.card-img-top {
+    height: 220px;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.card:hover .card-img-top {
+    transform: scale(1.05);
+}
+
+/* Cuerpo */
+.card-body {
+    padding: 20px;
+    text-align: center;
+}
+
+/* Título */
+.card-title {
+    font-size: 1.5rem;
+    color: #222;
+    margin-bottom: 10px;
+}
+
+/* Texto */
+.card-text {
+    color: #666;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+/* Botón */
+.btn-primary {
+    display: inline-block;
+    margin-top: 15px;
+    background: linear-gradient(135deg, #8C0318, #8C0318);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 30px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #b6051f, #b6051f);
+    transform: scale(1.05);
+}

@@ -1,0 +1,58 @@
+.footer{
+    background-color: #8C0318;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.footer h3{
+    color: rgb(255, 255, 255);
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.footer p{
+    margin-bottom: 20px;
+}
+
+.redes{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.btn-red{
+    text-decoration: none;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-red:hover{
+    transform: scale(1.05);
+}
+
+.instagram{
+    background-color: #E1306C;
+}
+
+.facebook{
+    background-color: #1877F2;
+}
+
+.twitter{
+    background-color: #000;
+}
+
+.youtube{
+    background-color: #FF0000;
+}
+
+.copyright{
+    font-size: 14px;
+    color: #bdbdbd;
+}

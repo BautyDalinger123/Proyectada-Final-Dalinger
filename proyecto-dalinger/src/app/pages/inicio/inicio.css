@@ -1,0 +1,253 @@
+main{
+    background:#090909;
+    color:white;
+}
+
+/* HERO */
+
+.hero{
+
+    min-height:85vh;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:80px;
+
+    background:
+
+    linear-gradient(rgba(0,0,0,.65),
+    rgba(0,0,0,.65)),
+
+    url("https://images.unsplash.com/photo-1492144534655-ae79c964c9d4");
+
+    background-size:cover;
+
+    background-position:center;
+}
+
+.hero-texto{
+
+    max-width:800px;
+
+    text-align:center;
+}
+
+.etiqueta{
+
+    background:#8C0318;
+
+    color:black;
+
+    border:2px solid white;
+
+    padding:8px 18px;
+
+    border-radius:30px;
+
+    font-weight:bold;
+}
+
+.hero h1{
+
+    font-size:90px;
+
+    margin:25px 0;
+}
+
+.hero p{
+
+    font-size:22px;
+
+    line-height:1.8;
+}
+
+.botones{
+
+    margin-top:40px;
+}
+
+.btn-principal,
+.btn-secundario{
+
+    text-decoration:none;
+
+    padding:15px 30px;
+
+    border-radius:40px;
+
+    margin:10px;
+
+    display:inline-block;
+
+    font-weight:bold;
+
+    transition:.3s;
+}
+
+.btn-principal{
+
+    background:#8C0318;
+
+    border:2px solid white;
+
+    color:black;
+}
+
+.btn-secundario{
+
+    background:#8C0318;
+
+    border:2px solid white;
+
+    color:rgb(0, 0, 0);
+}
+
+.btn-principal:hover,
+.btn-secundario:hover{
+
+    transform:translateY(-5px);
+}
+
+/* ESTADÍSTICAS */
+
+.estadisticas{
+
+    display:flex;
+
+    justify-content:space-evenly;
+
+    flex-wrap:wrap;
+
+    padding:70px 20px;
+}
+
+.dato{
+
+    text-align:center;
+}
+
+.dato h2{
+
+    color:#8C0318;
+
+    font-size:55px;
+}
+
+/* DESTACADOS */
+
+.destacados{
+
+    padding:80px 50px;
+}
+
+.destacados h2{
+
+    text-align:center;
+
+    margin-bottom:50px;
+
+    font-size:45px;
+}
+
+.contenedor-cards{
+
+    display:flex;
+
+    gap:30px;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+}
+
+.card-prime{
+
+    width:350px;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    background:#151515;
+
+    transition:.3s;
+
+    border:1px solid #222;
+}
+
+.card-prime:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 0 25px #8C0318;
+}
+
+.card-prime h3{
+
+    color:#8C0318;
+
+    margin-bottom:20px;
+}
+
+/* MARCAS */
+
+.marcas{
+
+    padding:80px 40px;
+
+    text-align:center;
+}
+
+.marcas h2{
+
+    font-size:45px;
+
+    margin-bottom:50px;
+}
+
+.logos{
+
+    display:flex;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+    gap:30px;
+}
+
+.logos div{
+
+    width:180px;
+
+    height:90px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border:1px solid #333;
+
+    border-radius:15px;
+
+    font-size:28px;
+
+    font-weight:bold;
+
+    transition:.3s;
+}
+
+.logos div:hover{
+
+    background:#8C0318;
+
+    color:black;
+
+    transform:scale(1.1);
+}

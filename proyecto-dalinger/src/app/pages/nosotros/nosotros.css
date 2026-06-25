@@ -1,0 +1,176 @@
+main{
+    background:#0a0a0a;
+    color:white;
+}
+
+/* HERO */
+
+.hero{
+
+    background:
+
+    linear-gradient(rgba(0,0,0,.75),
+
+    rgba(0,0,0,.75)),
+
+    url("https://images.unsplash.com/photo-1503376780353-7e6692767b70");
+
+    background-size:cover;
+
+    background-position:center;
+}
+.btn-rojo{
+    color:#ffffff;
+    background-color: #8C0318;
+    border:2px solid white;
+}
+.btn-colorcito{
+    color:#000000;
+    background-color: #8C0318;
+    
+}
+.historia{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:80px;
+
+    padding:100px 80px;
+
+    flex-wrap:wrap;
+}
+
+.texto{
+
+    max-width:600px;
+}
+
+.texto h2{
+
+    font-size:50px;
+
+    color:#8C0318;
+
+    margin-bottom:30px;
+}
+
+.texto p{
+
+    font-size:18px;
+
+    line-height:1.8;
+
+    margin-bottom:20px;
+}
+
+.imagen{
+
+    width:500px;
+
+    height:350px;
+
+    border:2px solid white;
+
+    border-radius:25px;
+
+    background:
+
+    linear-gradient(rgba(0,0,0,.2),
+    rgba(0,0,0,.2)),
+
+    url("https://images.unsplash.com/photo-1494976388531-d1058494cdd8");
+
+    background-size:cover;
+
+    background-position:center;
+}
+
+
+/* ESTADÍSTICAS */
+
+.stat-box{
+
+    background:#151515;
+
+    border:1px solid #222;
+
+    border-radius:20px;
+
+    padding:35px;
+
+    transition:.3s;
+}
+
+.stat-box:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 0 30px #8C0318;
+}
+
+.stat-box h2{
+
+    color:#8C0318;
+
+    font-size:55px;
+
+    font-weight:bold;
+}
+
+/* TARJETAS */
+
+.premium-card{
+
+    background:#151515;
+
+    border:1px solid #222;
+
+    color:white;
+
+    border-radius:25px;
+
+    transition:.3s;
+}
+
+.premium-card:hover{
+
+    transform:translateY(-12px);
+
+    box-shadow:0 0 30px #8C0318;
+}
+
+.premium-card h3{
+
+    color:#8C0318;
+}
+
+/* EQUIPO */
+
+.team-card{
+
+    background:#151515;
+
+    color:white;
+
+    border:1px solid #222;
+
+    border-radius:25px;
+
+    transition:.3s;
+}
+
+.team-card:hover{
+
+    transform:translateY(-12px);
+
+    box-shadow:0 0 30px #8C0318;
+}
+
+.avatar{
+
+    font-size:70px;
+}
